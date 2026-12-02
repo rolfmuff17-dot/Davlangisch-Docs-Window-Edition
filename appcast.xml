@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Davlanggisch Docs – Software Updates</title>
+        <link>https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition</link>
+        <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs macOS.</description>
+        <language>de</language>
+
+        <!-- ==================== VERSION 1.2.0 (BUILD 11) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.2.0</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch Docs 1.2.0 (Build 11):</h2>
+                <ul>
+                    <li><strong>1. Aufklappbare Grammatik-Karten pro Zeile (Accordion-System) &amp; Automatische Bündelung:</strong> Jede Tabellenzeile im Wörterbuch verfügt über ein Aufklapp-Symbol (▶ / ▼ sowie den Button „▼ Formen“), das sämtliche gebeugten Formen kompakt unter einem einzigen Eintrag bündelt, sodass in der Haupttabelle nur die Grundformen (z. B. Verben auf „-it“ und Adjektiv-Grundformen) angezeigt werden:
+                        <ul>
+                            <li><em>Verben (Grundstamm auf „-it“):</em> Bestehende Konjugationszeilen im Wörterbuch werden automatisch unter dem Infinitiv auf „-it“ zusammengefasst. Beim Aufklappen erscheint eine übersichtliche Konjugationstabelle über alle Personen (ich/in, du/to, er·sie·es/hil·hel·hol, wir/worn, ihr/hirst, sie/huls) und alle drei Zeitformen (Gegenwart/Präsens, Vergangenheit/Präteritum, Zukunft/Futur I) – jeweils mit eigenem Vorlese-Button.</li>
+                            <li><em>Adjektive:</em> Bestehende Steigerungsformen werden automatisch unter der Grundform gebündelt. Im aufgeklappten Bereich werden Grundform, Komparativ (-er), Superlativ mit und ohne „am“ (-estet) sowie Geschlechts-, Mehrzahl- und unbestimmte Endungen inklusive Vorlesefunktion dargestellt.</li>
+                            <li><em>Nomen:</em> Kompakte Bündelung von Singular, Plural, bestimmten und unbestimmten Artikeln (li / e) sowie Kontext- und Kasusformen inklusive Vorlesefunktion.</li>
+                        </ul>
+                    </li>
+                    <li><strong>2. Kaya AI Beispielsatz-Generator &amp; Kontext-Vorschau:</strong> Direkt innerhalb jeder aufgeklappten Wortkarte erzeugt Kaya AI auf Klick („Beispielsätze generieren“) 1–2 passende Beispielsätze auf Deutsch zusammen mit der korrekten Davlanggisch-Übersetzung, Lautschrift und Audio-Vorlesefunktion.</li>
+                    <li><strong>3. Wortstamm-, Reim-Finder &amp; Silben-Generator:</strong>
+                        <ul>
+                            <li><em>Live Wortstamm- &amp; Reim-Check:</em> Zeigt beim Eintippen automatisch bestehende Davlanggisch-Wörter mit identischer Anfangssilbe (Wortstamm-Check) oder Endsilbe (Reim-Check) an, um ungewollte Verwechslungen zu vermeiden.</li>
+                            <li><em>Silben-Generator:</em> Erzeugt per Knopfdruck („Silben-Generator“ sowie über die Kaya AI Leiste) neue, noch nicht vergebene Davlanggisch-Wortvorschläge inklusive Silbengliederung und Lautschrift passend zur Wortart.</li>
+                        </ul>
+                    </li>
+                    <li><strong>4. Echtzeit-Farbcheck &amp; Wortart-Farben für deutsche Wörter:</strong>
+                        <ul>
+                            <li><em>Wortart-Farben in der Tabelle:</em> Jedes deutsche Wort in der Wörterbuch-Tabelle wird automatisch in der passenden Farbe seiner Wortart dargestellt (Nomen = Blau, Verb = Grün, Adjektiv = Violett, Präposition/Artikel/Pronomen = Orange, Sonstige = Grau).</li>
+                            <li><em>Echtzeit-Duplikat-Schriftfarbe:</em> Beim Eintippen eines neuen Wortes prüft das Eingabefeld live gegen die Datenbank und färbt die Schrift sofort rot ein, sobald das deutsche Wort bereits existiert.</li>
+                        </ul>
+                    </li>
+                    <li><strong>5. Separater Vorschlags-Gist &amp; Passwortgeschützte Admin-Freigabe:</strong>
+                        <ul>
+                            <li>Anbindung der Vorschlags-Gist-Datenbank (<code>bb3d97c220652d5207341b2a6b4b19af</code>) für eingereichte Wortvorschläge im Vorschlags-Modus.</li>
+                            <li>Neuer Bereich „Wortvorschläge verwalten“ in den Einstellungen mit Namensauswahl (Auswahl des Erfinder-/Benutzerprofils für Eintrag und Freigabe), Inline-Bearbeitung, Ablehnen-Funktion und passwortgeschützter Admin-Freigabe („In Hauptdatenbank übernehmen“), die ausgewählte Vorschläge in den Haupt-Gist überträgt und aus dem Vorschlags-Gist entfernt.</li>
+                        </ul>
+                    </li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 24 Nov 2026 20:34:25 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.2.0/DavlanggischDocs-1.2.0.dmg"
+                length="2477817"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="QKydbYtfJLhZ8Ia3LMuedNzXkcKucmboZuPqUSljf7jv6QJXxjkrOCZO1dui3GI06BUNHtgY4+cEuW16uyhCBg==" />
+        </item>
+
+        <!-- ==================== VERSION 1.1.3 (BUILD 10) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.1.3</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch Docs 1.1.3 (Build 10):</h2>
+                <ul>
+                    <li><strong>Live-Bearbeitung der GitHub Gist Datenbank:</strong> Neuer Schieberegler in der oberen Leiste des Wörterbuch-Modus. Wörter können direkt in der Tabelle bearbeitet werden und synchronisieren sich live mit GitHub Gist – ganz ohne störende Toast-Meldungen beim Schreiben.</li>
+                    <li><strong>Gelöschte Wörter (Papierkorb &amp; Wiederherstellung):</strong> Beim Löschen von Wörtern im Live-Modus werden diese aus der Gist-Datenbank entfernt und in den Bereich „Gelöschte Wörter“ verschoben. Versehentlich gelöschte Wörter können dort wiederhergestellt oder endgültig geleert werden.</li>
+                    <li><strong>Duplikat-Bestätigung („Ich weiss was ich tue“):</strong> Wenn ein Wort bereits im Wörterbuch existiert, wird die Hinzufügung nicht mehr starr blockiert. Ein Dialogfeld erlaubt das bewusste Bestätigen oder Abbrechen.</li>
+                    <li><strong>Interaktive Wortart-Auswahl per Doppelklick:</strong> Doppelklick auf die Wortart in der Wörterbuch-Tabelle öffnet ein praktisches Auswahlmenü mit allen Wortarten (Nomen, Verb, Adjektiv, Präposition, Artikel, Pronomen, Adverb, Konjunktion, Wort).</li>
+                    <li><strong>Erweiterte Steigerungsformen bei Adjektiven:</strong> Der Komparativ wird korrekt als Adjektiv erfasst. Der Superlativ wird automatisch doppelt angelegt: einmal mit „am“ (z. B. „am schnellsten“) und einmal ohne „am“ (z. B. „schnellsten“) – bei identischer Davlanggisch-Übersetzung.</li>
+                    <li><strong>Kaya AI Dokumenten-Assistent:</strong> Beim Erfinden von Wörtern fragt Kaya im Dokumentenmodus zuerst „Soll ich das Wort im Dokument einfügen?“, es sei denn, der Nutzer verlangt ausdrücklich die direkte Einfügung. Erfundene Verben enden standardmäßig auf „-it“ (außer anders verlangt) und enthalten direkt alle Konjugationsformen; Adjektive enthalten direkt alle Steigerungsformen.</li>
+                    <li><strong>Google, Microsoft &amp; Facebook OAuth behoben:</strong> Zuverlässige Anmeldung über OAuth-Anbieter ohne vorzeitige Zugriffsverweigerung. Autorisierte Nutzerkonten bleiben für künftige Sitzungen gespeichert.</li>
+                    <li><strong>Sperrung &amp; Passwort in den Einstellungen:</strong> Das Zugangspasswort kann in den Einstellungen geändert werden. Die Sperrung beim Öffnen kann auf Wunsch für bis zu 1 Woche aufgehoben werden.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 10 Nov 2026 21:14:52 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.3/DavlanggischDocs-1.1.3.dmg"
+                length="2450803"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="/EcspexD4/ccP64X1M2HgNDCd2Yyhh82CYWGNby7FJhwqoJtdcXsAxP+h5ejp1RmBN1/6OHyEbO/N8tXOz2EAA==" />
+        </item>
+
+        <!-- ==================== VERSION 1.1.2 (BUILD 9) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.1.2</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch Docs 1.1.2 (Build 9):</h2>
+                <ul>
+                    <li><strong>GitHub Token &amp; Gist-Export behoben:</strong> Zuverlässige Synchronisation und Export in das Wörterbuch-Gist mit automatischer Erkennung und Token-Präfix-Normalisierung (HTTP 401 behoben).</li>
+                    <li><strong>Sicherheitssperre &amp; Zugriffsschutz:</strong> Neuer Freischaltschutz mit Zugriffspasswort sowie Authentifizierung für autorisierte Kundenkonten.</li>
+                    <li><strong>Admin-Zugriffskontrolle:</strong> Exklusiver Zugriff auf die Admin-Einstellungen für Schöpfer und Administratoren des Übersetzers.</li>
+                    <li><strong>Stabilität &amp; Benutzeroberfläche:</strong> Optimierte Menüführung, verbesserte Fenstersteuerung und Performance.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sun, 08 Nov 2026 18:43:39 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.2/DavlanggischDocs-1.1.2.dmg"
+                length="2442182"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="dytrUdImDPmIBL2AU4A1wNxNWA/YfTuPK2ztFGUrqx3E/Uco2MKrbaRiyuW3g+N9qj9kYCkf01s+kKAcSafnBQ==" />
+        </item>
+
+        <!-- ==================== VERSION 1.1.1 (BUILD 7) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.1.1</title>
+            <description><![CDATA[
+                <h2>Neuheiten in Davlanggisch Docs 1.1.1 (Build 7):</h2>
+                <ul>
+                    <li><strong>Kaya AI &amp; Wörterbuch-Synchronisation:</strong> Schnelle und zuverlässige Vokabelgenerierung und Wörterbuchsuche.</li>
+                    <li><strong>GitHub Token &amp; Gist Synchronisation:</strong> Export und Synchronisation der Wörterbuchdatenbank mit GitHub Gist.</li>
+                    <li><strong>Stabilität &amp; Benutzeroberfläche:</strong> Optimierte Menüführung, verbesserte Fenstersteuerung und Performance.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 07 Nov 2026 22:51:00 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.1/DavlanggischDocs-1.1.1.dmg"
+                length="2413788"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="ei9Idg9mSITWGv0XbQfZdkHzLRTbMJrQRJprSTQhZzdeYyRSN7eD962s8Z71HQvTMPA8k5UFPLSLflqZbfSeDQ==" />
+        </item>
+
+        <!-- ==================== VERSION 1.1.0 (BUILD 5) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.1.0</title>
+            <description><![CDATA[
+                <h2>Neuheiten in Davlanggisch Docs 1.1.0 (Build 5):</h2>
+                <ul>
+                    <li><strong>Sparkle Auto-Update Signatur optimiert:</strong> Vollständige Inside-Out-Code-Signierung aller eingebetteten Sparkle-Dienste (Updater, Autoupdate, Downloader &amp; Installer XPC-Services) – das Update über <code>⌘ + U</code> installiert nun fehlerfrei auf allen Macs.</li>
+                    <li><strong>Profilbild &amp; Persönliche Daten:</strong> Das Profilbild im Header ist jederzeit aktiv klickbar und öffnet das persönliche Menü mit Anzeige von Kontodaten, Status, E-Mail-Provider und direktem Schnellzugriff auf die Einstellungen.</li>
+                    <li><strong>Hauptmenü (Drei Striche) &amp; Entwickler-Ansicht:</strong> Das Seitenmenü gleitet zuverlässig von links ein. Die Erfinder &amp; Schöpfer (Nolan Muff &amp; Davide Gennaro) sowie Mitwirkende (Julius Ungnadner &amp; Gabriel Negro), Nutzungsbedingungen und Datenschutz sind nun direkt einsehbar.</li>
+                    <li><strong>Kaya AI Engine auf Gemini 2.5 Flash aktualisiert:</strong> Fehlerfreie Wort-Erfindung und Konversation ohne Fehlermeldungen über veraltete Modelle.</li>
+                    <li><strong>Strikte Modus-Trennung auf der Startseite:</strong> Klare Trennung zwischen <em>„Leeres Dokument“</em> (vollwertige Textverarbeitung) sowie <em>„Wörterbuch Dokument“</em> &amp; <em>„Gist Wörterbuch importieren“</em> (reine, übersichtliche Wörterbuch-Listenansicht ohne Office-/Word-Formatierungsknöpfe, mit exklusiven Knöpfen <strong>Herunterladen</strong> als JSON/CSV/TXT und <strong>In GitHub Gist exportieren</strong>).</li>
+                    <li><strong>Vollwertiger Dokumenten-Editor (Google Docs / Microsoft Word Funktionsparität):</strong> DIN-A4 &amp; US Letter Seitenlayout, Randmarkierungen, dynamische Seitenumbrüche, Kopf- &amp; Fußzeilen, Mehrspaltensatz sowie Fußnotenverwaltung.</li>
+                    <li><strong>Typografie, Tabellen, Medien &amp; LaTeX-Formeln:</strong> Schriftarten, Punktgrößen, Tabelleneditor, Bilder mit Textumbruch und LaTeX-Formeleditor.</li>
+                    <li><strong>Strikte Davlanggisch-Kleinschreibung &amp; Deutsche Rechtschreibprüfung:</strong> In Davlanggisch (<em>Übersetzung</em> &amp; <em>Aussprache</em>) sind ausschließlich Kleinbuchstaben möglich; auf Deutsch werden Nomen am Anfang großgeschrieben und Verben kleingeschrieben.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 07 Nov 2026 18:30:00 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.0/DavlanggischDocs-1.1.0.dmg"
+                length="2414057"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="vefr/pckyKXWR8sHNN9geC81TerPhF0oTgGA8tdHxsWewm2ez9yY4O5yxtLWs/mWXm601GPuJ242tGTY9uw+AA==" />
+        </item>
+
+        <!-- ==================== VERSION 1.0.2 (BUILD 3) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.0.2</title>
+            <description><![CDATA[
+                <h2>Neuheiten in Davlanggisch Docs 1.0.2 (Build 3):</h2>
+                <ul>
+                    <li><strong>Fehlerbehebung für Kaya KI-Modal:</strong> Das Kaya AI Begleit- und Dialogfenster ist nun 100% blickdicht (solider Hintergrund). Text und Wörterbuch-Tabellen aus dem dahinterliegenden Dokument scheinen nicht mehr durch.</li>
+                    <li><strong>Menüführung &amp; Seitenleiste:</strong> Zuverlässiges Ein- und Ausfahren des Hauptmenüs (Drei Striche ☰ oben links) per Klick sowie Schließen durch Klick auf den abgedunkelten Hintergrund.</li>
+                    <li><strong>Stabilität beim Gist-Import:</strong> Verbesserte Fehlerbehandlung beim Herunterladen des Live-Wörterbuchs mit Rückmeldung bei langsamer Internetverbindung.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 30 Oct 2026 19:30:00 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.2/DavlanggischDocs-1.0.2.dmg"
+                length="2325172"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="durPbWSMnWc+7xHZ1DaT8jqk0lJEhyrao+L5/Gg5E6MbfkCKbdZrUKYljKmzAXpU8V+3ffMQAvagW2tl/1EkDw==" />
+        </item>
+
+        <!-- ==================== VERSION 1.0.1 (BUILD 2) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.0.1</title>
+            <description><![CDATA[
+                <h2>Neuheiten in Davlanggisch Docs 1.0.1 (Build 2):</h2>
+                <ul>
+                    <li><strong>Vergangenheits-Wörter (Präteritum) Blockade:</strong> Vergangenheitsformen (-ate, -ates, -atet, -at sowie unregelmäßige Formen wie hitate, albat oder deutsche Präterita) werden im Wörterbuch nicht mehr akzeptiert, da Wörterbucheinträge reine Gegenwarts-/Grundformen sein müssen.</li>
+                    <li><strong>Duplikat-Prüfung gegen Live-Gist &amp; Dokument:</strong> Wörter, die bereits im 4.346+ Wörter zählenden Live-Gist oder im Dokument existieren, werden automatisch abgelehnt und rot hervorgehoben.</li>
+                    <li><strong>Direkter Live-Gist Wörterbuch-Import:</strong> Neues Dokument mit allen 4.346+ Wörtern direkt per 1-Klick auf dem Dashboard oder im Editor importieren.</li>
+                    <li><strong>Intelligenter Smart-Paste Parser:</strong> Kopierte Wortlisten mit oder ohne Aussprache (Tabs, Pipes, Doppelpunkte, JSON) werden automatisch analysiert und in die richtigen Tabellenspalten eingefügt.</li>
+                    <li><strong>Kaya KI mit zwei Betriebsmodi:</strong>
+                        <ul>
+                            <li><em>Vollbild-Modus (Dashboard):</em> Vollwertiges KI-Studio mit Konversationsverlauf (synchronisiert mit dem Davlanggisch-Übersetzer) und neuem Chat.</li>
+                            <li><em>Side-Panel Modus (Im Dokument):</em> Rechts andockendes Begleitfenster mit In-Dokument-Suche und 1-Klick-Wortübernahme.</li>
+                        </ul>
+                    </li>
+                    <li><strong>App-Updates über Kaya:</strong> Kaya kann auf Sprachbefehl („App updaten“, „Nach Updates suchen“) die automatische Sparkle-Aktualisierung anstoßen.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 30 Oct 2026 18:15:00 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.1/DavlanggischDocs-1.0.1.dmg"
+                length="2326211"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="rccruKrX7kNI4QbnrNQQ9jPKr291NYLNHh3g3/GjeRmWd2Q5KdzXut4vtt51aRRt9xAXmzg4ycT/51Mj7S/dBA==" />
+        </item>
+
+        <!-- ==================== VERSION 1.0.0 (BUILD 1) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.0.0</title>
+            <description><![CDATA[
+                <h2>Neuheiten in Davlanggisch Docs 1.0.0 (Build 1):</h2>
+                <ul>
+                    <li><strong>Google Docs-Design:</strong> Modernes Dashboard mit Dokumenten-Raster, Titelsuche, 3-Striche-Drawer und 9-Punkte-Waffel-Menü.</li>
+                    <li><strong>Unendliches Dokumentenblatt:</strong> Breites Endlosblatt mit linksbündiger Zeilennummerierung (1, 2, 3...) und editierbarem Dokumenttitel.</li>
+                    <li><strong>Wörterbuch-Syntax &amp; Gist-Kompatibilität:</strong> Direkte Erstellung und Verwaltung von Davlanggisch-Wortdefinitionen ({ "de": "...", "schrift": "...", "laut": "..." }).</li>
+                    <li><strong>✦ Kaya KI-Studio:</strong> Intelligente Wortschöpfung nach linguistischen Davlanggisch-Regeln mit 1-Klick-Übernahme ins Dokument. Multi-Modell Fallback (gemini-3-flash-preview, gemini-3.1-flash-lite) über native macOS URLSession.</li>
+                    <li><strong>Konto &amp; Profil-Lightbox:</strong> Vollständiges Anmeldesystem (E-Mail/Passwort, Google, Microsoft) mit Profilbild-Großansicht (Lightbox), Account-Wechsler und automatischer Sitzungssynchronisation.</li>
+                    <li><strong>Eigenständiges App-Icon:</strong> Einzigartiges Apple-Squircle-Design für macOS Dock und Finder.</li>
+                    <li><strong>Sparkle 2 Auto-Updater:</strong> Automatische Hintergrund-Updates direkt über GitHub Releases.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 30 Oct 2026 17:30:00 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.0/DavlanggischDocs-1.0.0.dmg"
+                length="2070508"
+                type="application/x-apple-diskimage"
+                sparkle:edSignature="Xlh+iL1xO+yp5ru+LqSq86L2faj9B437hxQf+IEbggVIus9s8LbtAEJfbTmusmn9GtjH8ajgYvPYSaVonVAECQ==" />
+        </item>
+    </channel>
+</rss>
