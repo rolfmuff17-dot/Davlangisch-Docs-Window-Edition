@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <title>Davlanggisch Docs – Software Updates</title>
-        <link>https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition</link>
-        <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs macOS.</description>
+        <link>https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition</link>
+        <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs Windows (Windows 10 / 11 Edition).</description>
         <language>de</language>
 
         <!-- ==================== VERSION 1.2.0 (BUILD 11) ==================== -->
@@ -45,10 +45,10 @@
             <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.2.0/DavlanggischDocs-1.2.0.dmg"
-                length="2477817"
-                type="application/x-apple-diskimage"
-                sparkle:edSignature="QKydbYtfJLhZ8Ia3LMuedNzXkcKucmboZuPqUSljf7jv6QJXxjkrOCZO1dui3GI06BUNHtgY4+cEuW16uyhCBg==" />
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.2.0/DavlanggischDocs-1.2.0.exe"
+                length="8444928"
+                type="application/octet-stream"
+                sparkle:edSignature="FaZmP7/dcEUzfj4YdKJkXbUFBOhV9CsZae/nR9tGYivhCF/Eb7Zum+uTvYafHpACmKr+NvtngA4AY+mLDs63DQ==" />
         </item>
 
         <!-- ==================== VERSION 1.1.3 (BUILD 10) ==================== -->
@@ -72,9 +72,9 @@
             <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.3/DavlanggischDocs-1.1.3.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.1.3/DavlanggischDocs-1.1.3.exe"
                 length="2450803"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="/EcspexD4/ccP64X1M2HgNDCd2Yyhh82CYWGNby7FJhwqoJtdcXsAxP+h5ejp1RmBN1/6OHyEbO/N8tXOz2EAA==" />
         </item>
 
@@ -95,9 +95,9 @@
             <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.2/DavlanggischDocs-1.1.2.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.1.2/DavlanggischDocs-1.1.2.exe"
                 length="2442182"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="dytrUdImDPmIBL2AU4A1wNxNWA/YfTuPK2ztFGUrqx3E/Uco2MKrbaRiyuW3g+N9qj9kYCkf01s+kKAcSafnBQ==" />
         </item>
 
@@ -117,9 +117,9 @@
             <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.1/DavlanggischDocs-1.1.1.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.1.1/DavlanggischDocs-1.1.1.exe"
                 length="2413788"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="ei9Idg9mSITWGv0XbQfZdkHzLRTbMJrQRJprSTQhZzdeYyRSN7eD962s8Z71HQvTMPA8k5UFPLSLflqZbfSeDQ==" />
         </item>
 
@@ -144,9 +144,9 @@
             <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.1.0/DavlanggischDocs-1.1.0.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.1.0/DavlanggischDocs-1.1.0.exe"
                 length="2414057"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="vefr/pckyKXWR8sHNN9geC81TerPhF0oTgGA8tdHxsWewm2ez9yY4O5yxtLWs/mWXm601GPuJ242tGTY9uw+AA==" />
         </item>
 
@@ -166,9 +166,9 @@
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.2/DavlanggischDocs-1.0.2.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.0.2/DavlanggischDocs-1.0.2.exe"
                 length="2325172"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="durPbWSMnWc+7xHZ1DaT8jqk0lJEhyrao+L5/Gg5E6MbfkCKbdZrUKYljKmzAXpU8V+3ffMQAvagW2tl/1EkDw==" />
         </item>
 
@@ -196,9 +196,9 @@
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.1/DavlanggischDocs-1.0.1.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.0.1/DavlanggischDocs-1.0.1.exe"
                 length="2326211"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="rccruKrX7kNI4QbnrNQQ9jPKr291NYLNHh3g3/GjeRmWd2Q5KdzXut4vtt51aRRt9xAXmzg4ycT/51Mj7S/dBA==" />
         </item>
 
@@ -222,9 +222,9 @@
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/rolfmuff17-dot/Davlanggisch-docs-macOS-Edition/releases/download/v1.0.0/DavlanggischDocs-1.0.0.dmg"
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.0.0/DavlanggischDocs-1.0.0.exe"
                 length="2070508"
-                type="application/x-apple-diskimage"
+                type="application/octet-stream"
                 sparkle:edSignature="Xlh+iL1xO+yp5ru+LqSq86L2faj9B437hxQf+IEbggVIus9s8LbtAEJfbTmusmn9GtjH8ajgYvPYSaVonVAECQ==" />
         </item>
     </channel>
