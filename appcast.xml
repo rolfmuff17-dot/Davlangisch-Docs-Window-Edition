@@ -6,6 +6,28 @@
         <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs Windows (Windows 10 / 11 Edition).</description>
         <language>de</language>
 
+        <!-- ==================== VERSION 1.2.2 (BUILD 13) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.2.2</title>
+            <description><![CDATA[
+                <h2>Fehlerbehebungen &amp; Verbesserungen in Davlanggisch Docs 1.2.2 (Build 13):</h2>
+                <ul>
+                    <li><strong>Passwort-Sperre beim Start entfernt:</strong> Direkter Zugang ohne vorgeschaltete Passwort-Abfrage auf Website, macOS und Windows.</li>
+                    <li><strong>100% automatische Wortarten-Erkennung (kein generisches „Wort“ mehr):</strong> Alle Wörter (inkl. konjugierter Einzelverben, gebeugter Adjektive, Präpositionen wie „am“, Pronomen wie „ihn“, Adverbien, Interjektionen und mathematischer Zeichen) werden automatisch ihrer exakten Wortart zugeordnet.</li>
+                    <li><strong>Überall professionelle Vektor-Icons statt Emojis:</strong> Sämtliche Emojis in der gesamten Oberfläche (inkl. Vorlese-Knopf bei jedem Wort, Toolbar, Grammatik-Karten und Einstellungen) wurden durch klare, einheitliche SVG-Symbole ersetzt.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 20:31:51 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.2.2/DavlanggischDocs-1.2.2.exe"
+                length="8489984"
+                type="application/octet-stream"
+                sparkle:edSignature="kWHjPevrvEdVUI8cDXXJzxw8q4I1TlkWtaH+dxFf8zk/HYVpfUvzoDbYBCm4m4JF3pP4+MUJd2MTDJ2CnXDDBA==" />
+        </item>
+
         <!-- ==================== VERSION 1.2.1 (BUILD 12) ==================== -->
         <item>
             <title>Davlanggisch Docs Version 1.2.1</title>
