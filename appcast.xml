@@ -6,6 +6,29 @@
         <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs Windows (Windows 10 / 11 Edition).</description>
         <language>de</language>
 
+        <!-- ==================== VERSION 1.2.1 (BUILD 12) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.2.1</title>
+            <description><![CDATA[
+                <h2>Fehlerbehebungen &amp; Verbesserungen in Davlanggisch Docs 1.2.1 (Build 12):</h2>
+                <ul>
+                    <li><strong>Strenge Verb-Gruppierung ohne Vermischung ähnlicher Wörter:</strong> Konjugationsformen werden jetzt nur noch unter dem exakt zugehörigen Grundverb gebündelt (z. B. bleiben <em>nehmen</em> und <em>heben</em> strikt getrennt statt im selben Ordner zusammengefasst).</li>
+                    <li><strong>Vollständige Wortarten-Sortierung &amp; -Farben:</strong> Neben Nomen, Verben, Präpositionen und Adjektiven werden nun auch Artikel, Pronomen, Adverbien, Konjunktionen, Zahlwörter und Interjektionen exakt erkannt, farblich markiert und sauber sortiert.</li>
+                    <li><strong>Überarbeitete Anmeldung &amp; neue Website-Adresse:</strong> Modernisiertes Anmelde-Fenster mit offiziellen Google-, Microsoft- &amp; Facebook-Icons, direktem App-Rücksprung ohne Weiterleitung und aktualisierter Website-URL (<code>davlanggisch-docs.netlify.app</code>).</li>
+                    <li><strong>Professionelle Icons &amp; größere Bedienelemente im Kaya KI-Assistenten:</strong> Alle Emojis im Kaya-Menü und Seitenmenü wurden durch klare, professionelle Vektor-Symbole ersetzt; das Drei-Punkte-Menü und alle Buttons in der unteren KI-Leiste sind jetzt größer und besser bedienbar.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 17:45:00 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.2.1/DavlanggischDocs-1.2.1.exe"
+                length="8476160"
+                type="application/octet-stream"
+                sparkle:edSignature="bu0WK2EbX6RrmNv6hAVIecdJpoYO0YoCu6b2IVJ3CR6DvmbBul+wWrEfaDuaBXXcOxuW52q8kkICiGhypLo+BA==" />
+        </item>
+
         <!-- ==================== VERSION 1.2.0 (BUILD 11) ==================== -->
         <item>
             <title>Davlanggisch Docs Version 1.2.0</title>
