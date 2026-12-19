@@ -6,6 +6,28 @@
         <description>Neueste Updates und Wörterbuch-Erweiterungen für Davlanggisch Docs Windows (Windows 10 / 11 Edition).</description>
         <language>de</language>
 
+        <!-- ==================== VERSION 1.2.3 (BUILD 14) ==================== -->
+        <item>
+            <title>Davlanggisch Docs Version 1.2.3</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch Docs 1.2.3 (Build 14):</h2>
+                <ul>
+                    <li><strong>Lokale Speicher-Abfrage mit Speicherort-Auswahl:</strong> Beim Fertigstellen oder Schließen eines Text- oder Wörterbuch-Dokuments fragt die App automatisch, ob das Dokument lokal gespeichert werden soll, und lässt dich den Speicherort direkt wählen.</li>
+                    <li><strong>Konto löschen &amp; Wörterbuch herunterladen:</strong> Im Kontomenü kannst du ab sofort das gesamte Live-Wörterbuch herunterladen oder dein Konto dauerhaft aus Supabase löschen.</li>
+                    <li><strong>Vollständig optimiertes Handy-Layout &amp; Google-Docs-Plus-Knopf (Website):</strong> Die Web-Version passt sich jetzt sauber an Smartphone-Bildschirme an und bietet unten rechts einen blauen Plus-Knopf für schnellen Zugriff auf Wörter erfinden, leeres Dokument, Wörterbuch-Dokument und Gesamtwörterbuch-Download.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 19 Dec 2026 10:19:15 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Docs-Window-Edition/releases/download/v1.2.3/DavlanggischDocs-1.2.3.exe"
+                length="8511488"
+                type="application/octet-stream"
+                sparkle:edSignature="cHoFHKuPeqn8e0B4IY2irAryS2BKHU/FggisgVPE2c2gIoyl3CI0I49YqWw8MfCl4hUg6VktAFazhLrw4OCoAg==" />
+        </item>
+
         <!-- ==================== VERSION 1.2.2 (BUILD 13) ==================== -->
         <item>
             <title>Davlanggisch Docs Version 1.2.2</title>
